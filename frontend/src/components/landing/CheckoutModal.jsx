@@ -11,7 +11,7 @@ const COUNTRY_CODES = [
 
 export default function CheckoutModal({ open, onClose, pkg }) {
   // 🟢 WALLSTREET CANLIYA GEÇİŞ ŞALTERİ 🟢
-  const IS_PAYMENT_ACTIVE = false;
+  const IS_PAYMENT_ACTIVE = true;
 
   const [formData, setFormData] = useState({
     name: "", surname: "", email: "", countryCode: "+90", manualCountryCode: "",
