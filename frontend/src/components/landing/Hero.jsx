@@ -50,7 +50,7 @@ export default function Hero() {
           data-testid="hero-subheadline"
           className="fade-up delay-2 mt-7 max-w-3xl mx-auto text-center text-zinc-400 text-base md:text-lg leading-relaxed"
         >
-          Gerçek zamanlı kurumsal emir akışı, <span className="text-teal-300">sıfır gecikmeli</span> WebSocket altyapısı ve
+          Seans içi kurumsal emir akışları, <span className="text-teal-300">yüksek hızlı</span> analitik veri işleme altyapısı ve
           <span className="text-purple-300"> kantitatif opsiyon modelleri</span> ile Wall Street&apos;in kara kutusunu aydınlatın.
           GEX, VEX, DEX ve 0DTE dinamiklerini saniye saniye okuyun.
         </p>
