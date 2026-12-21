@@ -2,11 +2,13 @@ import React from "react";
 import { Cpu, Zap, Database, Shield } from "lucide-react";
 
 const partners = [
-  { name: "Opra Option Chain", tag: "Options Chain · Tick" },
-  { name: "Alpaca API", tag: "US Equities · Snapshots" },
-  { name: "Deribit", tag: "Crypto Options · OI" },
-  { name: "Yahoo Finance", tag: "OHLC · Historical" },
+  { name: "Options Analytics", tag: "GEX · DEX · VEX · CHEX", market: "WS" },
+  { name: "Global Markets Data", tag: "US Equities & Indexes · Snapshots", market: "WS" },
+  { name: "Crypto Options", tag: "BTC / ETH · OI & Flow", market: "WS" },
+  { name: "OHLC Data Engine", tag: "OHLC · Multi-Timeframe", market: "WS" },
+  { name: "Privy Flow Charts", tag: isTr ? "K-Line Charts · Açık Kaynak" : "K-Line · Open Source", market: "BIST" },
 ];
+
 
 const stats = [
   { value: "1.2M+", label: "Opsiyon kontratı / saniye", icon: Cpu },
@@ -37,7 +39,7 @@ export default function Technology() {
             <p className="mt-5 text-zinc-400 text-base leading-relaxed">
               Milisaniyeler içinde milyonlarca opsiyon kontratını işleyerek
               Piyasa Yapıcı (Market Maker) riskten korunma duvarlarını tespit
-              ediyoruz. Opra Option Chain&apos;in tick-level zincirleri, Alpaca&apos;nın
+              ediyoruz. US Equities, Indexes & Crypto Markets Option Chain&apos;in tick-level zincirleri, Global Piyasaların&apos;nın
               kurumsal anlık görüntüleri ve Deribit&apos;in türev verileri tek bir
               akış halinde birleşir.
             </p>
