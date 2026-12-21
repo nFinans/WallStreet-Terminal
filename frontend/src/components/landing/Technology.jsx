@@ -6,7 +6,7 @@ const partners = [
   { name: "Global Markets Data", tag: "US Equities & Indexes · Snapshots", market: "WS" },
   { name: "Crypto Options", tag: "BTC / ETH · OI & Flow", market: "WS" },
   { name: "OHLC Data Engine", tag: "OHLC · Multi-Timeframe", market: "WS" },
-  { name: "Privy Flow Charts", tag: isTr ? "K-Line Charts · Açık Kaynak" : "K-Line · Open Source", market: "BIST" },
+  { name: "Privy Flow Charts", tag: "K-Line Charts · Açık Kaynak", market: "BIST" },
 ];
 
 
