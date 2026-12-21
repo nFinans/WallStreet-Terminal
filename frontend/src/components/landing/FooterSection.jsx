@@ -148,11 +148,11 @@ export default function FooterSection() {
                 </span>
               </div>
               <div className="flex items-center justify-between">
-                <span className="text-zinc-500">Opra Option Chain</span>
+                <span className="text-zinc-500">Options Analytics</span>
                 <span className="text-amber-400">AKTİF</span>
               </div>
               <div className="flex items-center justify-between">
-                <span className="text-zinc-500">Alpaca · Deribit</span>
+                <span className="text-zinc-500">US Equities, Indexes & Crypto Markets Data</span>
                 <span className="text-amber-400">AKTİF</span>
               </div>
             </div>
