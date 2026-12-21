@@ -25,7 +25,7 @@ export const PACKAGES = [
       "0DTE Map — gün içi gamma & volatilite patlaması tespiti",
       "Interval Map — kurumsal ayak izi hacim profilleri",
       "US Equities, Indexes & Crypto Marketler Opsiyon Data Analitikleri",
-      "Sıfır gecikmeli WebSocket altyapısı",
+      "Yüksek hızlı analitik veri işleme altyapısı",
       "nFinans topluluk erişimi",
     ],
   },
