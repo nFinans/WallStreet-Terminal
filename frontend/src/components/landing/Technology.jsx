@@ -12,7 +12,7 @@ const partners = [
 
 const stats = [
   { value: "1.2M+", label: "Opsiyon kontratı / saniye", icon: Cpu },
-  { value: "<60ms", label: "WebSocket gecikme", icon: Zap },
+  { value: "%99.9", label: "Sistem sürekliliği", icon: Zap },
   { value: "24/7", label: "Veri akışı", icon: Database },
   { value: "TLS 1.3", label: "Şifreli kanal", icon: Shield },
 ];
@@ -32,15 +32,15 @@ export default function Technology() {
               // ALTYAPI & VERİ
             </div>
             <h2 className="font-mono font-black tracking-tighter text-4xl md:text-5xl text-white leading-[1.02]">
-              Sıfır gecikme.
+              Yüksek hızlı motor.
               <br />
               <span className="text-amber-400">Sınırsız veri.</span>
             </h2>
             <p className="mt-5 text-zinc-400 text-base leading-relaxed">
-              Milisaniyeler içinde milyonlarca opsiyon kontratını işleyerek
+              Yüksek performanslı analitik motorumuzla opsiyon zincirlerini işleyerek
               Piyasa Yapıcı (Market Maker) riskten korunma duvarlarını tespit
               ediyoruz. US Equities, Indexes & Crypto Markets Option Chain&apos;in tick-level zincirleri, Global Piyasaların&apos;nın
-              kurumsal anlık görüntüleri ve Deribit&apos;in türev verileri tek bir
+              kurumsal piyasa metrikleri ve kripto opsiyon türev analizleri tek bir
               akış halinde birleşir.
             </p>
 
@@ -149,8 +149,8 @@ export default function Technology() {
                 <div className="mt-6 flex items-center justify-between border-t border-white/5 pt-4 font-mono text-[10px] uppercase tracking-[0.2em] text-zinc-500">
                   <span>throughput</span>
                   <span className="text-amber-400">1.24M evt/s</span>
-                  <span>latency</span>
-                  <span className="text-teal-400">42ms</span>
+                  <span>engine</span>
+                  <span className="text-teal-400">optimal</span>
                 </div>
               </div>
             </div>
