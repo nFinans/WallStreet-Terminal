@@ -29,7 +29,7 @@ export default function FooterSection() {
               </div>
             </div>
             <p className="mt-5 text-sm text-zinc-500 leading-relaxed max-w-md">
-              Kurumsal opsiyon zekası, kantitatif modeller ve sıfır gecikmeli
+              Kurumsal opsiyon zekası, kantitatif modeller ve yüksek hızlı
               veri akışları üreten kantitatif analiz platformu.
             </p>
           </div>
