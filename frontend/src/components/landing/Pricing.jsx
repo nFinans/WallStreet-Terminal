@@ -13,11 +13,13 @@ export const PACKAGES = [
     planId: "plan_Qbox6n2EjRRLY",
     name: "6 Aylık Erişim",
     tagline: "Yarım sezon · Kurumsal odak",
-    price: "12.000",
-    currency: "TRY",
+    price: "15.500",
+    oldPrice: "20.500",
+    currency: "TL",
     period: "6 ay",
-    note: "KDV Dahil",
+    note: "KDV Dahil · Taksit İmkanı",
     featured: false,
+    savings: "%24 Avantaj",
     cta: "6 Aylık Paketi Satın Al",
     features: [
       "Opus Wall & Cockpit — gerçek zamanlı piyasa rejimi, Net GEX & Vanna",
@@ -34,12 +36,13 @@ export const PACKAGES = [
     planId: "plan_QbVjw794ciU1n",
     name: "Yıllık Erişim",
     tagline: "Tam sezon · En çok tercih edilen",
-    price: "16.000",
-    currency: "TRY",
+    price: "21.000",
+    oldPrice: "31.500",
+    currency: "TL",
     period: "12 ay",
-    note: "KDV Dahil",
+    note: "KDV Dahil · Taksit İmkanı",
     featured: true,
-    savings: "33% Tasarruf",
+    savings: "%33 Tasarruf",
     cta: "Yıllık Paketi Satın Al",
     features: [
       "Opus Wall & Cockpit — gerçek zamanlı piyasa rejimi, Net GEX & Vanna",
@@ -154,7 +157,12 @@ export default function Pricing() {
               </div>
 
               {/* Price */}
-              <div className="mt-7 pb-7 border-b border-white/5 flex items-baseline gap-2">
+              <div className="mt-7 pb-7 border-b border-white/5 flex flex-wrap items-baseline gap-2">
+                {p.oldPrice && (
+                  <span className="font-mono text-sm text-zinc-500 line-through mr-1">
+                    {p.oldPrice} {p.currency}
+                  </span>
+                )}
                 <span
                   className={`font-mono font-black text-5xl md:text-6xl tracking-tighter ${
                     p.featured ? "text-amber-400 text-glow-amber" : "text-white"
